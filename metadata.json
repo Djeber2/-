@@ -1,0 +1,8 @@
+{
+  "name": "ELITE ACCA",
+  "description": "منصة التوقعات  الذكية — توقعات مدروسة بعناية و بإستراتيجيات ممتازة",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
